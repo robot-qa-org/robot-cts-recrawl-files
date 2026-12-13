@@ -1,2 +1,3 @@
-# robot-cts-recrawl-files
-Robot CTS GitHub connector fixtures
+# Recrawl fixture
+
+Baseline file of a 10.recrawl_changes case.
